@@ -1,32 +1,140 @@
-# URL Shortener Full Stack Project
+# 🔗 URL Shortener Full Stack Application
 
-A full-stack URL shortener application built using React, Spring Boot, PostgreSQL and JWT Authentication.
+A modern full-stack URL Shortener application built using React, Spring Boot, PostgreSQL and JWT Authentication.
 
-## Features
+## 🌐 Live Demo
 
+👉 https://nayan-url-shortener.netlify.app
+
+---
+
+## 🚀 Features
+
+### Authentication
 - User Registration
 - User Login
 - JWT Authentication
-- URL Shortening
-- Analytics Tracking
+- Protected Routes
 
-## Tech Stack
+### URL Management
+- Create Short URLs
+- Redirect to Original URLs
+- View User URLs
+- URL Analytics
+
+### Analytics
+- Click Tracking
+- Dashboard Statistics
+- Graph Visualization
+
+### Security
+- Spring Security
+- JWT Token Authentication
+- Protected APIs
+
+---
+
+## 🛠 Tech Stack
 
 ### Frontend
 - React
-- React Query
+- Vite
 - Tailwind CSS
+- React Query
+- React Router
 
 ### Backend
 - Java
 - Spring Boot
 - Spring Security
 - JWT
+- Hibernate
+- JPA
+
+### Database
 - PostgreSQL
 
-## Future Improvements
+### Deployment
+- Netlify
+- Docker
 
+---
+
+## 📸 Screenshots
+
+### Landing Page
+
+![Landing Page](Screenshots/LandingPage.png)
+
+---
+### Register Page
+
+![Register Page](Screenshots/RegisterPage.png)
+
+---
+
+### Login Page
+
+![Login Page](Screenshots/LoginPage.png)
+
+---
+
+### Dashboard
+
+![Dashboard](Screenshots/Dashboard.png)
+
+---
+
+### Analytics
+
+![Analytics](Screenshots/Analytics.png)
+
+---
+
+## 📁 Project Structure
+
+```text
+Backend/
+Frontend/
+Screenshots/
+README.md
+```
+
+---
+
+## ⚙️ Run Locally
+
+### Backend
+
+```bash
+cd Backend
+mvn spring-boot:run
+```
+
+### Frontend
+
+```bash
+cd Frontend
+npm install
+npm run dev
+```
+
+---
+
+## 🔮 Future Improvements
+
+- Custom Short URLs
 - QR Code Generation
-- Custom URLs
-- Redis Cache
+- Link Expiration
+- Redis Caching
 - Rate Limiting
+- Email Verification
+- Swagger Documentation
+
+---
+
+## 👨‍💻 Author
+
+Nayan Deep Joshi
+
+MCA Student | Java Backend Developer
