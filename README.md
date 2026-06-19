@@ -102,7 +102,7 @@ https://nayan-url-shortener.netlify.app
 ### Landing Page
 
 <<<<<<< HEAD
-![Landing Page](Screenshots/LandingPage.png)
+![Landing Page](Screenshots/landingPage.png)
 
 ---
 ### Register Page
