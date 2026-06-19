@@ -138,27 +138,6 @@ Screenshots/
 README.md
 ```
 
----
-
-## ⚙️ Run Locally
-
-=======
-![Landing Page](Screenshots/landing-page.png)
-
-### Login Page
-
-![Login Page](Screenshots/login-page.png)
-
-### Dashboard
-
-![Dashboard](Screenshots/dashboard.png)
-
-### Analytics
-
-![Analytics](Screenshots/analytics.png)
-
----
-
 ## ⚙️ Local Setup
 
 ### Clone Repository
