@@ -4,6 +4,7 @@ A modern full-stack URL Shortener application built using React, Spring Boot, Po
 
 ## 🌐 Live Demo
 
+<<<<<<< HEAD
 👉 https://nayan-url-shortener.netlify.app
 
 ---
@@ -31,6 +32,42 @@ A modern full-stack URL Shortener application built using React, Spring Boot, Po
 - Spring Security
 - JWT Token Authentication
 - Protected APIs
+=======
+https://nayan-url-shortener.netlify.app
+
+---
+
+## 🚀 Features
+
+### Authentication
+
+* User Registration
+* User Login
+* JWT Authentication
+* Protected Routes
+* Secure API Access
+
+### URL Management
+
+* Create Short URLs
+* Redirect to Original URLs
+* View User URLs
+* Delete URLs
+* URL Ownership Validation
+
+### Analytics
+
+* Click Tracking
+* URL Statistics
+* Dashboard Analytics
+* Graph Visualization
+
+### Security
+
+* Spring Security
+* JWT Token Authentication
+* Protected Endpoints
+>>>>>>> 91ca634af373d2b2da10ffe9b354e7b1e227d744
 
 ---
 
@@ -64,6 +101,7 @@ A modern full-stack URL Shortener application built using React, Spring Boot, Po
 
 ### Landing Page
 
+<<<<<<< HEAD
 ![Landing Page](Screenshots/LandingPage.png)
 
 ---
@@ -104,10 +142,40 @@ README.md
 
 ## ⚙️ Run Locally
 
+=======
+![Landing Page](Screenshots/landing-page.png)
+
+### Login Page
+
+![Login Page](Screenshots/login-page.png)
+
+### Dashboard
+
+![Dashboard](Screenshots/dashboard.png)
+
+### Analytics
+
+![Analytics](Screenshots/analytics.png)
+
+---
+
+## ⚙️ Local Setup
+
+### Clone Repository
+
+```bash
+git clone https://github.com/nayandeep-08/url-shortener-fullstack.git
+```
+
+>>>>>>> 91ca634af373d2b2da10ffe9b354e7b1e227d744
 ### Backend
 
 ```bash
 cd Backend
+<<<<<<< HEAD
+=======
+mvn clean install
+>>>>>>> 91ca634af373d2b2da10ffe9b354e7b1e227d744
 mvn spring-boot:run
 ```
 
@@ -123,6 +191,7 @@ npm run dev
 
 ## 🔮 Future Improvements
 
+<<<<<<< HEAD
 - Custom Short URLs
 - QR Code Generation
 - Link Expiration
@@ -130,6 +199,16 @@ npm run dev
 - Rate Limiting
 - Email Verification
 - Swagger Documentation
+=======
+* Custom Short URLs
+* QR Code Generation
+* Redis Caching
+* Rate Limiting
+* Link Expiration
+* Email Verification
+* Swagger Documentation
+* CI/CD Pipeline
+>>>>>>> 91ca634af373d2b2da10ffe9b354e7b1e227d744
 
 ---
 
@@ -137,4 +216,8 @@ npm run dev
 
 Nayan Deep Joshi
 
+<<<<<<< HEAD
 MCA Student | Java Backend Developer
+=======
+MCA Student | Java Backend Developer
+>>>>>>> 91ca634af373d2b2da10ffe9b354e7b1e227d744
